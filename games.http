@@ -1,0 +1,29 @@
+GET http://localhost:5146/games
+
+###
+
+GET http://localhost:5146/games/2
+
+###
+POST http://localhost:5146/games
+Content-Type: application/json
+
+{
+    "name":"need for speed",
+    "genre":"racing",
+    "price":6.99,
+    "releaseDate": "2014-04-07"
+}
+
+###
+PUT http://localhost:5146/games/2
+Content-Type: application/json
+
+{
+    "name":"need for speed",
+    "genre":"",
+    "price":6.99,
+    "releaseDate": "2014-04-07"
+}
+###
+DELETE http://localhost:5146/games/2

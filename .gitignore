@@ -1,0 +1,21 @@
+bin/
+obj/
+
+.vs/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Publish output
+publish/
+
+# Logs and runtime files
+*.log
+*.cache
+*.tmp
+*.pid
+
+# Local app settings (only if they contain private/local values)
+appsettings.Development.json

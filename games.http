@@ -21,7 +21,7 @@ Content-Type: application/json
 
 {
     "name":"need for speed",
-    "genre":"",
+    "genre":"racing",
     "price":6.99,
     "releaseDate": "2014-04-07"
 }
